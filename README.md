@@ -75,6 +75,7 @@ I develop end-to-end web applications with an emphasis on clean architecture, ma
 .
 ├── frontend
 │   ├── React.js
+│   ├── Typescript
 │   ├── Component Architecture
 │   └── State Management
 │
