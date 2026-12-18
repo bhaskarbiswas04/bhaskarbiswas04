@@ -3,7 +3,7 @@
 BHASKAR BISWAS @Software Engineer:~$ whoami
 ```
 
-### Full Stack MERN Developer
+### Full Stack Developer (MERN)
 
 *Building scalable web applications, designing robust APIs, and developing reliable backend systems.*
 
